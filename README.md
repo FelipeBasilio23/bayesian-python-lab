@@ -30,4 +30,4 @@ All exercises use `np.random.default_rng(238550)`, so the outputs are reproducib
 - [ ] Gibbs sampling with correlated parameters
 - [ ] Bayesian regression and MCMC diagnostics (R-hat, ESS)
 
-Study references: *Statistical Rethinking* (McElreath) and *Bayesian Data Analysis* (Gelman et al.).
+Study references: Statistical Rethinking (McElreath) and Bayesian Data Analysis (Gelman et al.).
